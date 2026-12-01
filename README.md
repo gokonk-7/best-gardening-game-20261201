@@ -29,7 +29,7 @@ Six original crops pay off on different schedules: fast cheap Sunradish, sweet S
 Carrot, night-blooming Moonpetal (the only crop that grows in winter), heavy Ember
 Tomato, twice-fruiting Dewberry, and the slow, huge Gold Pumpkin.
 
-## Play it
+## Run
 
 The game is static files under `game/` — no build step, no network request. Serve
 `game/` with any static server and open `index.html` in a desktop browser, for
@@ -60,3 +60,7 @@ Screenshots are deterministic scenes of the game's own code:
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Built for [make.fun](https://make.fun/?ref=sqj6a0rx).
