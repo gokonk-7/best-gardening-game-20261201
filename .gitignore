@@ -1,0 +1,7 @@
+kit/
+kit.tar.gz
+competition.json
+requirements.json
+out/
+transcripts.tar.gz
+node_modules/
